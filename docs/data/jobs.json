@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:49:35Z",
+ "generated_at": "2026-12-20T10:53:14Z",
  "min_relevance": 35,
  "profile": {
   "hide_duration_mismatch": true,
@@ -29,7 +29,7 @@
    "key": "alcon",
    "label": "workday:alcon.wd5.myworkdayjobs.com/?",
    "listed": 0,
-   "ms": 19511,
+   "ms": 47967,
    "status": "error",
    "url": "https://alcon.wd5.myworkdayjobs.com/"
   },
@@ -65,9 +65,21 @@
    "key": "google-deepmind",
    "label": "greenhouse:deepmind",
    "listed": 0,
-   "ms": 20477,
+   "ms": 50590,
    "status": "error",
    "url": "https://job-boards.greenhouse.io/deepmind"
+  },
+  {
+   "ats": "browser",
+   "company": "IBM Research",
+   "error": "no job links found (site layout may have changed; update link_pattern)",
+   "kept": 0,
+   "key": "ibm-research",
+   "label": "browser:www.ibm.com",
+   "listed": 0,
+   "ms": 47678,
+   "status": "error",
+   "url": "https://www.ibm.com/careers/search?q=intern&field_keyword_05[0]=Switzerland"
   },
   {
    "ats": "auto",
@@ -101,7 +113,7 @@
    "key": "meta",
    "label": "browser:www.metacareers.com",
    "listed": 0,
-   "ms": 15669,
+   "ms": 16312,
    "status": "error",
    "url": "https://www.metacareers.com/jobs?q=intern&offices[0]=Zurich%2C%20Switzerland"
   },
@@ -125,7 +137,7 @@
    "key": "mistral-ai",
    "label": "lever:mistral",
    "listed": 0,
-   "ms": 8002,
+   "ms": 12627,
    "status": "error",
    "url": "https://jobs.lever.co/mistral"
   },
@@ -149,7 +161,7 @@
    "key": "proton",
    "label": "greenhouse:proton",
    "listed": 0,
-   "ms": 19370,
+   "ms": 48023,
    "status": "error",
    "url": "https://job-boards.eu.greenhouse.io/proton"
   },
@@ -173,7 +185,7 @@
    "key": "sandoz",
    "label": "workday:sandoz.wd3.myworkdayjobs.com/?",
    "listed": 0,
-   "ms": 20535,
+   "ms": 48242,
    "status": "error",
    "url": "https://sandoz.wd3.myworkdayjobs.com/"
   },
@@ -185,7 +197,7 @@
    "key": "sony-ai",
    "label": "html:ai.sony",
    "listed": 0,
-   "ms": 488,
+   "ms": 616,
    "status": "error",
    "url": "https://ai.sony/joinus/"
   },
@@ -197,7 +209,7 @@
    "key": "squirro",
    "label": "greenhouse:squirro",
    "listed": 0,
-   "ms": 19154,
+   "ms": 48070,
    "status": "error",
    "url": "https://job-boards.eu.greenhouse.io/squirro"
   },
@@ -233,7 +245,7 @@
    "key": "amazon",
    "label": "amazon:jobs",
    "listed": 261,
-   "ms": 13799,
+   "ms": 47335,
    "resolved": null,
    "status": "ok",
    "url": "https://www.amazon.jobs/en/locations/switzerland"
@@ -245,8 +257,8 @@
    "kept": 0,
    "key": "anthropic",
    "label": "greenhouse:anthropic",
-   "listed": 726,
-   "ms": 1314,
+   "listed": 725,
+   "ms": 1699,
    "resolved": null,
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/anthropic"
@@ -259,7 +271,7 @@
    "key": "anybotics",
    "label": "lever:anybotics",
    "listed": 22,
-   "ms": 1275,
+   "ms": 1837,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.lever.co/anybotics"
@@ -272,7 +284,7 @@
    "key": "apple",
    "label": "browser:jobs.apple.com",
    "listed": 20,
-   "ms": 21736,
+   "ms": 50415,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.apple.com/en-us/search?search=intern&location=switzerland-CHE"
@@ -285,7 +297,7 @@
    "key": "artifact",
    "label": "recruitee:artifactsa",
    "listed": 5,
-   "ms": 1892,
+   "ms": 1790,
    "resolved": null,
    "status": "ok",
    "url": "https://artifactsa.recruitee.com"
@@ -298,7 +310,7 @@
    "key": "cern",
    "label": "smartrecruiters:CERN",
    "listed": 92,
-   "ms": 9494,
+   "ms": 13886,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.smartrecruiters.com/CERN"
@@ -311,7 +323,7 @@
    "key": "climeworks",
    "label": "recruitee:climeworks",
    "listed": 5,
-   "ms": 1692,
+   "ms": 2392,
    "resolved": null,
    "status": "ok",
    "url": "https://climeworks.recruitee.com"
@@ -324,7 +336,7 @@
    "key": "comparis",
    "label": "personio:comparis-ch",
    "listed": 1,
-   "ms": 2011,
+   "ms": 2062,
    "resolved": null,
    "status": "ok",
    "url": "https://comparis-ch.jobs.personio.de"
@@ -338,7 +350,7 @@
    "key": "cradle",
    "label": "ashby:cradlebio",
    "listed": 5,
-   "ms": 1582,
+   "ms": 1852,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/cradlebio"
@@ -352,7 +364,7 @@
    "key": "deepjudge",
    "label": "ashby:deepjudge",
    "listed": 22,
-   "ms": 1694,
+   "ms": 1946,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/deepjudge"
@@ -365,7 +377,7 @@
    "key": "disney-research",
    "label": "workday:disney.wd5.myworkdayjobs.com/disneycareer",
    "listed": 2,
-   "ms": 23024,
+   "ms": 50164,
    "note": "no Switzerland facet; filtered by location text",
    "resolved": null,
    "status": "ok",
@@ -379,7 +391,7 @@
    "key": "ethonai",
    "label": "recruitee:ethonai",
    "listed": 0,
-   "ms": 1841,
+   "ms": 2095,
    "resolved": null,
    "status": "empty",
    "url": "https://ethonai.recruitee.com"
@@ -393,7 +405,7 @@
    "key": "flexion-robotics",
    "label": "workable:flexion-robotics",
    "listed": 20,
-   "ms": 1826,
+   "ms": 2018,
    "resolved": null,
    "status": "ok",
    "url": "https://apply.workable.com/flexion-robotics/"
@@ -407,7 +419,7 @@
    "key": "getyourguide",
    "label": "ashby:getyourguide",
    "listed": 78,
-   "ms": 1833,
+   "ms": 2071,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/getyourguide"
@@ -420,7 +432,7 @@
    "key": "google",
    "label": "browser:www.google.com",
    "listed": 1,
-   "ms": 11719,
+   "ms": 15071,
    "resolved": null,
    "status": "ok",
    "url": "https://www.google.com/about/careers/applications/jobs/results?q=intern&location=Switzerland"
@@ -434,7 +446,7 @@
    "key": "gravis-robotics",
    "label": "lever:gravisrobotics",
    "listed": 12,
-   "ms": 1907,
+   "ms": 2032,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.lever.co/gravisrobotics"
@@ -443,11 +455,11 @@
    "ats": "workday",
    "company": "Hitachi Energy",
    "error": null,
-   "kept": 0,
+   "kept": 1,
    "key": "hitachi-energy",
    "label": "workday:hitachi.wd1.myworkdayjobs.com/hitachi",
    "listed": 109,
-   "ms": 43857,
+   "ms": 59971,
    "resolved": null,
    "status": "ok",
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi"
@@ -460,23 +472,10 @@
    "key": "hugging-face",
    "label": "workable:huggingface",
    "listed": 5,
-   "ms": 201,
+   "ms": 148,
    "resolved": null,
    "status": "ok",
    "url": "https://apply.workable.com/huggingface/"
-  },
-  {
-   "ats": "browser",
-   "company": "IBM Research",
-   "error": null,
-   "kept": 0,
-   "key": "ibm-research",
-   "label": "browser:www.ibm.com",
-   "listed": 1,
-   "ms": 46165,
-   "resolved": null,
-   "status": "ok",
-   "url": "https://www.ibm.com/careers/search?q=intern&field_keyword_05[0]=Switzerland"
   },
   {
    "ats": "workable",
@@ -486,7 +485,7 @@
    "key": "inait",
    "label": "workable:inaitsa",
    "listed": 0,
-   "ms": 1499,
+   "ms": 1731,
    "resolved": null,
    "status": "empty",
    "url": "https://apply.workable.com/inaitsa/"
@@ -499,7 +498,7 @@
    "key": "isomorphic-labs",
    "label": "greenhouse:isomorphiclabs",
    "listed": 39,
-   "ms": 472,
+   "ms": 240,
    "resolved": null,
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/isomorphiclabs"
@@ -513,7 +512,7 @@
    "key": "jua",
    "label": "ashby:jua",
    "listed": 8,
-   "ms": 1755,
+   "ms": 2038,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/jua"
@@ -526,7 +525,7 @@
    "key": "latticeflow-ai",
    "label": "workable:latticeflow",
    "listed": 3,
-   "ms": 1280,
+   "ms": 1620,
    "resolved": null,
    "status": "ok",
    "url": "https://apply.workable.com/latticeflow/"
@@ -539,7 +538,7 @@
    "key": "logitech",
    "label": "workday:logitech.wd5.myworkdayjobs.com/Logitech",
    "listed": 7,
-   "ms": 23938,
+   "ms": 50798,
    "resolved": null,
    "status": "ok",
    "url": "https://logitech.wd5.myworkdayjobs.com/Logitech"
@@ -551,8 +550,8 @@
    "kept": 0,
    "key": "microsoft",
    "label": "browser:jobs.careers.microsoft.com",
-   "listed": 19,
-   "ms": 22509,
+   "listed": 18,
+   "ms": 23699,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=Switzerland"
@@ -566,7 +565,7 @@
    "key": "neural-concept",
    "label": "ashby:neuralconcept",
    "listed": 39,
-   "ms": 1639,
+   "ms": 1920,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/neuralconcept"
@@ -579,7 +578,7 @@
    "key": "nexthink",
    "label": "smartrecruiters:Nexthink",
    "listed": 55,
-   "ms": 1798,
+   "ms": 2057,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.smartrecruiters.com/Nexthink"
@@ -592,7 +591,7 @@
    "key": "novartis",
    "label": "workday:novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "listed": 18,
-   "ms": 23562,
+   "ms": 52098,
    "resolved": null,
    "status": "ok",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers"
@@ -605,7 +604,7 @@
    "key": "nvidia",
    "label": "workday:nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
    "listed": 18,
-   "ms": 25513,
+   "ms": 62808,
    "resolved": null,
    "status": "ok",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
@@ -617,8 +616,8 @@
    "kept": 0,
    "key": "openai",
    "label": "ashby:openai",
-   "listed": 908,
-   "ms": 357,
+   "listed": 904,
+   "ms": 406,
    "resolved": null,
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/openai"
@@ -631,7 +630,7 @@
    "key": "pinterest",
    "label": "greenhouse:pinterest",
    "listed": 129,
-   "ms": 1435,
+   "ms": 574,
    "resolved": "pinterest",
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/pinterest"
@@ -644,7 +643,7 @@
    "key": "rai-institute",
    "label": "lever:rai",
    "listed": 0,
-   "ms": 360,
+   "ms": 10716,
    "resolved": null,
    "status": "empty",
    "url": "https://jobs.lever.co/rai"
@@ -656,8 +655,8 @@
    "kept": 2,
    "key": "roche",
    "label": "workday:roche.wd3.myworkdayjobs.com/roche-ext",
-   "listed": 110,
-   "ms": 30121,
+   "listed": 109,
+   "ms": 57067,
    "resolved": null,
    "status": "ok",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext"
@@ -670,7 +669,7 @@
    "key": "scandit",
    "label": "greenhouse:scandit",
    "listed": 12,
-   "ms": 1408,
+   "ms": 571,
    "resolved": null,
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/scandit"
@@ -683,7 +682,7 @@
    "key": "sophia-genetics",
    "label": "workable:sophia-genetics",
    "listed": 57,
-   "ms": 1684,
+   "ms": 1913,
    "resolved": null,
    "status": "ok",
    "url": "https://apply.workable.com/sophia-genetics/"
@@ -696,7 +695,7 @@
    "key": "swiss-re",
    "label": "html:careers.swissre.com",
    "listed": 10,
-   "ms": 10448,
+   "ms": 14326,
    "resolved": null,
    "status": "ok",
    "url": "https://careers.swissre.com/search/?q=intern&locationsearch=Switzerland"
@@ -709,7 +708,7 @@
    "key": "unit8",
    "label": "workable:unit8",
    "listed": 41,
-   "ms": 1430,
+   "ms": 1779,
    "resolved": null,
    "status": "ok",
    "url": "https://apply.workable.com/unit8/"
@@ -722,7 +721,7 @@
    "key": "visium",
    "label": "workable:visium",
    "listed": 11,
-   "ms": 1526,
+   "ms": 1693,
    "resolved": null,
    "status": "ok",
    "url": "https://apply.workable.com/visium/"
@@ -732,35 +731,36 @@
   "carried": 0,
   "companies": 55,
   "fits": 10,
-  "jobs": 20,
+  "jobs": 21,
   "new": 1,
-  "requests": 564,
-  "seconds": 46.3,
-  "sources_error": 16,
-  "sources_ok": 38,
+  "requests": 555,
+  "seconds": 63.0,
+  "sources_error": 17,
+  "sources_ok": 37,
   "sources_skipped": 1
  },
  "version": 1,
  "jobs": [
-{"cities": ["Zürich"], "city": "Zürich", "company": "Amazon", "company_key": "amazon", "department": "Applied Science", "details": true, "duration": null, "first_seen": "2026-12-19", "fits": true, "flags": [], "id": "15fe2e74be3f", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "CH, Zurich", "match": 44, "origin": "amazon", "phd_only": false, "posted_at": "2026-12-18", "relevance": 65, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "C++", "Java", "LLMs", "Computer vision", "Statistics"], "snippet": "Join the next revolution in robotics at Amazon's Frontier AI & Robotics team, where you'll work alongside world-renowned AI pioneers to push the boundaries of what's possible in robotic intelligence. Completing an Applied Science internship, you'll be at the forefront of developing breakthrough foundation models that enable robots to perceive, understand, and interact with the…", "source": "amazon", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"},
-{"cities": ["Basel"], "city": "Basel", "company": "Roche", "company_key": "roche", "department": null, "details": true, "duration": {"fit": false, "label": "10–12 mo", "max": 12.0, "min": 10.0}, "first_seen": "2026-12-18", "fits": false, "flags": [], "id": "6a7e7dd8760d", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Basel", "match": 0, "origin": "roche", "phd_only": false, "posted_at": "2026-12-18", "relevance": 57, "remote": false, "salary": null, "sector": "Pharma & health", "skills": ["Python", "LLMs", "RAG"], "snippet": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to…", "source": "workday", "stale": false, "start": {"fit": false, "label": "Mar 2027", "month": "2027-03"}, "title": "Intern in AI for Genomics and Drug Safety (Basel, 10-12 Months)", "tracks": ["ML/AI", "Bio/Health"], "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Climeworks", "company_key": "climeworks", "department": "Operations", "details": true, "duration": {"fit": true, "label": "6 mo", "max": 6.0, "min": 6.0}, "first_seen": "2026-12-16", "fits": false, "flags": [], "id": "32e33206617c", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Zurich, Zürich, Switzerland", "match": 48, "origin": "climeworks", "phd_only": false, "posted_at": "2026-12-16", "relevance": 87, "remote": false, "salary": {"max": 2200, "min": 2200, "text": "chf 2,200 per month"}, "sector": "Climate", "skills": ["Python", "SQL"], "snippet": "• Turning Data into Impact: You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology. • Data Analytics: You will develop and maintain Python scripts and SQL queries that process and analyze data from our production plants, R&D facilities, and business systems to…", "source": "recruitee", "stale": false, "start": {"fit": false, "label": "Feb 2027", "month": "2027-02"}, "title": "Intern in Data and AI Products (80-100%)", "tracks": ["ML/AI"], "url": "https://climeworks.recruitee.com/o/intern-in-data-and-ai-products-80-100"},
-{"cities": ["Basel", "Rotkreuz"], "city": "Basel", "company": "Roche", "company_key": "roche", "department": null, "details": true, "duration": {"fit": true, "label": "6–12 mo", "max": 12.0, "min": 6.0}, "first_seen": "2026-12-14", "fits": false, "flags": [], "id": "43aa72794619", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Basel", "match": 55, "origin": "roche", "phd_only": false, "posted_at": "2026-12-14", "relevance": 100, "remote": false, "salary": null, "sector": "Pharma & health", "skills": ["Python", "SQL"], "snippet": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to…", "source": "workday", "stale": false, "start": {"fit": false, "label": "Dec 2026", "month": "2026-12"}, "title": "Workforce Optimization / Strategies (Data Science) Intern", "tracks": ["ML/AI", "Data Science"], "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Workforce-Optimization---Strategies--Data-Science--Intern_202609-124186"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-12-12", "fits": false, "flags": [], "id": "2243f4248abd", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland, Zurich", "match": 18, "origin": "nvidia", "phd_only": true, "posted_at": "2026-10-09", "relevance": 43, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "JAX", "C++", "CUDA", "Computer vision", "Reinforcement learning", "ROS"], "snippet": "NVIDIA is at the forefront of the AI and robotics revolution, and NVIDIA’s robotics teams are on a mission to build the essential technology that can enable any company to become a robotics company. The Seattle Robotics Lab is uniquely positioned at the intersection of open academic research and real-world industry impact, pursuing fundamental and applied robotics research…", "source": "workday", "stale": false, "start": {"fit": true, "label": "Summer 2027", "month": "2027-06"}, "title": "PhD Research Intern, Robotics - Summer 2027", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Robotics---Summer-2027_JR2027294"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-12-03", "fits": true, "flags": [], "id": "b3052c1706cc", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland, Zurich", "match": 52, "origin": "nvidia", "phd_only": false, "posted_at": "2026-12-02", "relevance": 79, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "LLMs", "Computer vision", "NLP", "Reinforcement learning", "Statistics"], "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars…", "source": "workday", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "Research Scientist Intern - 2027", "tracks": ["ML/AI", "Research"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Flexion Robotics", "company_key": "flexion-robotics", "department": "AI Engineering", "details": true, "duration": null, "first_seen": "2026-12-03", "fits": true, "flags": [], "id": "6f192b609327", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Zürich, Zurich, Switzerland", "match": 34, "origin": "flexion-robotics", "phd_only": false, "posted_at": "2026-12-02", "relevance": 45, "remote": false, "salary": null, "sector": "Robotics", "skills": ["Python", "PyTorch", "LLMs", "Computer vision", "Reinforcement learning"], "snippet": "About Flexion At Flexion, we're building the intelligence layer powering the next generation of humanoid robots. Our mission is to accelerate the transition from fragile prototypes to real-world humanoid deployment. We are founded by leading scientists in robot reinforcement learning (ex-Nvidia, ex-ETH Zürich), and backed by leading international VC firms. In just months,…", "source": "workable", "stale": false, "start": null, "title": "Research Intern - World Representations", "tracks": ["ML/AI", "Research"], "url": "https://apply.workable.com/j/41D551E5FD"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Flexion Robotics", "company_key": "flexion-robotics", "department": "AI Engineering", "details": true, "duration": null, "first_seen": "2026-11-22", "fits": true, "flags": [], "id": "2d3345ec9c9d", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Zürich, Zurich, Switzerland", "match": 50, "origin": "flexion-robotics", "phd_only": false, "posted_at": "2025-12-23", "relevance": 76, "remote": false, "salary": null, "sector": "Robotics", "skills": ["Python", "PyTorch", "Reinforcement learning", "Time series"], "snippet": "About Flexion: At Flexion, we're building the intelligence layer powering the next generation of humanoid robots. Our mission is to accelerate the transition from fragile prototypes to real-world deployment of humanoids. We are founded by leading scientists in robot reinforcement learning (ex-Nvidia, ex-ETH Zürich) and backed by leading international VC firms. Within a few…", "source": "workable", "stale": false, "start": null, "title": "Internship - Humanoid Motion Generation (Diffusion or Flow Matching)", "tracks": ["ML/AI"], "url": "https://apply.workable.com/j/BC921EFCF7"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Amazon", "company_key": "amazon", "department": "Applied Science", "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "0790c097b4f9", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "CH, Zurich", "match": 62, "origin": "amazon", "phd_only": false, "posted_at": "2026-11-10", "relevance": 100, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "SQL", "C++", "Java", "Statistics"], "snippet": "Are you a MS or PhD student interested in a 2026 Applied Science Internship in the field of Robotics? Do you enjoy diving deep into hard technical problems and coming up with solutions that enable successful products that improve the lives of people in a meaningful way? If this describes you, come join our research teams at Amazon. Key job responsibilities As an Applied…", "source": "amazon", "stale": false, "start": null, "title": "Applied Scientist Intern - VLA and DATA, RIVR", "tracks": ["ML/AI", "Research"], "url": "https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "f1fb31636c1b", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland, Zurich", "match": 60, "origin": "nvidia", "phd_only": false, "posted_at": "2026-11-03", "relevance": 67, "remote": false, "salary": null, "sector": "Big tech", "skills": ["C++", "CUDA", "LLMs"], "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars…", "source": "workday", "stale": false, "start": {"fit": true, "label": "Summer 2027", "month": "2027-06"}, "title": "AI Compiler Intern, CUDA Tile IR - Summer 2027", "tracks": ["ML/AI"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Pinterest", "company_key": "pinterest", "department": "University Engineering", "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "50227b27021f", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Zurich, CH", "match": 50, "origin": "pinterest", "phd_only": false, "posted_at": "2026-10-01", "relevance": 75, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "TensorFlow", "Spark", "C++", "Java", "Computer vision", "NLP"], "snippet": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for…", "source": "greenhouse", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "Machine Learning Intern 2027 (Zurich)", "tracks": ["ML/AI"], "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "57aaa510166a", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland, Zurich", "match": 48, "origin": "nvidia", "phd_only": false, "posted_at": "2026-10-20", "relevance": 71, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "C++"], "snippet": "NVIDIA's invention of the GPU 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI — the next era of computing — with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. Today, we are…", "source": "workday", "stale": false, "start": null, "title": "AI Compiler Formal Verification Intern", "tracks": ["ML/AI"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025"},
-{"cities": ["Geneva"], "city": "Geneva", "company": "CERN", "company_key": "cern", "department": "Any", "details": true, "duration": {"fit": false, "label": "4 mo", "max": 4.0, "min": 4.0}, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "ea2b8426bab1", "kind": "internship", "lang": "en", "languages": ["fr"], "last_seen": "2026-12-19", "location": "Geneva, GE, Switzerland", "match": 40, "origin": "cern", "phd_only": false, "posted_at": "2026-11-04", "relevance": 100, "remote": false, "salary": null, "sector": "Research", "skills": [], "snippet": "Job Description What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your interests and see how your studies come to life.…", "source": "smartrecruiters", "stale": false, "start": {"fit": true, "label": "Flexible", "month": null}, "title": "Short Term Internship 2027 - Data Science, AI & Analytics", "tracks": ["ML/AI", "Data Science"], "url": "https://jobs.smartrecruiters.com/CERN/744000159629244-short-term-internship-2027-data-science-ai-analytics"},
-{"cities": [], "city": null, "company": "Apple", "company_key": "apple", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "40fab4a8c384", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland", "match": 38, "origin": "apple", "phd_only": false, "posted_at": null, "relevance": 53, "remote": false, "salary": null, "sector": "Big tech", "skills": [], "snippet": "• Apple • • Store • Mac • iPad • iPhone • Watch • Vision • AirPods • TV & Home • Entertainment • Accessories • Support • • 0+ Careers at Apple • • Work at Apple • • Life at Apple • • Profile • • Sign In Search Apple Footer Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard…", "source": "browser", "stale": false, "start": null, "title": "Machine Learning and Artificial Intelligence Masters Internships", "tracks": ["ML/AI"], "url": "https://jobs.apple.com/en-us/details/200664221-3810/machine-learning-and-artificial-intelligence-masters-internships?team=STDNT"},
-{"cities": [], "city": null, "company": "Apple", "company_key": "apple", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "da4dc9a359db", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland", "match": 38, "origin": "apple", "phd_only": false, "posted_at": null, "relevance": 53, "remote": false, "salary": null, "sector": "Big tech", "skills": [], "snippet": "• Apple • • Store • Mac • iPad • iPhone • Watch • Vision • AirPods • TV & Home • Entertainment • Accessories • Support • • 0+ Careers at Apple • • Work at Apple • • Life at Apple • • Profile • • Sign In Search Apple Footer Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard…", "source": "browser", "stale": false, "start": null, "title": "Machine Learning and Artificial Intelligence Undergrad Internships", "tracks": ["ML/AI"], "url": "https://jobs.apple.com/en-us/details/200664780-3810/machine-learning-and-artificial-intelligence-undergrad-internships?team=STDNT"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "7bb407a62b21", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland, Zurich", "match": 27, "origin": "nvidia", "phd_only": true, "posted_at": "2026-10-09", "relevance": 62, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "JAX", "Reinforcement learning"], "snippet": "Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, encouraging…", "source": "workday", "stale": false, "start": {"fit": true, "label": "Summer 2027", "month": "2027-06"}, "title": "Robotics Simulation and Evaluation PhD Intern - Summer 2027", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Robotics-Simulation-and-Evaluation-PhD-Intern---Summer-2027_JR2027531"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Artifact", "company_key": "artifact", "department": "Technical", "details": true, "duration": {"fit": false, "label": "3 mo", "max": 3.0, "min": 3.0}, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "5f2826994bd7", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Zürich Oerlikon, Zürich, Switzerland", "match": 26, "origin": "artifact", "phd_only": false, "posted_at": "2024-04-23", "relevance": 99, "remote": false, "salary": null, "sector": "AI consulting", "skills": ["Python", "PyTorch", "TensorFlow", "scikit-learn", "SQL", "Spark", "Docker", "AWS"], "snippet": "Description AI brings huge potential, but many companies are still struggling to release the desired impact. We are a pragmatic and dynamic team to help “empower our business clients with AI”. You, as a talent, are needed to grow our business which started up from three founders with proven track-records in AI consulting and scaled AI implementations. For our powerful team, we…", "source": "recruitee", "stale": false, "start": null, "title": "AI Engineer / Consultant - Internship", "tracks": ["ML/AI"], "url": "https://artifactsa.recruitee.com/o/ai-engineer-consultant-internship"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "3039af216a96", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland, Zurich", "match": 24, "origin": "nvidia", "phd_only": true, "posted_at": "2026-09-28", "relevance": 85, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "C++", "CUDA", "Reinforcement learning"], "snippet": "We are recruiting outstanding Research Interns to work on autonomous vehicles, robotics, and physical AI! Intelligent machines that can perceive, reason, and safely interact with people and the physical world are rapidly becoming a reality. Self-driving cars, autonomous delivery and construction vehicles, mobile manipulators, and other robotic systems are moving closer to…", "source": "workday", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "PhD Research Intern, Autonomous Systems and Physical AI Research - 2027", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024606-1"},
-{"cities": [], "city": null, "company": "Apple", "company_key": "apple", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "09b81561fb8e", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Switzerland", "match": 8, "origin": "apple", "phd_only": true, "posted_at": null, "relevance": 53, "remote": false, "salary": null, "sector": "Big tech", "skills": [], "snippet": "• Apple • • Store • Mac • iPad • iPhone • Watch • Vision • AirPods • TV & Home • Entertainment • Accessories • Support • • 0+ Careers at Apple • • Work at Apple • • Life at Apple • • Profile • • Sign In Search Apple Footer Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard…", "source": "browser", "stale": false, "start": null, "title": "Machine Learning and Artificial Intelligence PhD Internships", "tracks": ["ML/AI", "Research"], "url": "https://jobs.apple.com/en-us/details/200664223-3810/machine-learning-and-artificial-intelligence-phd-internships?team=STDNT"},
-{"cities": ["Zürich"], "city": "Zürich", "company": "Google", "company_key": "google", "department": null, "details": true, "duration": {"fit": false, "label": "3 mo", "max": 3.0, "min": 3.0}, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "8519f9f78eec", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-19", "location": "Zürich, Switzerland", "match": 0, "origin": "google", "phd_only": false, "posted_at": null, "relevance": 35, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "C++", "Java", "GCP", "Computer vision", "NLP", "Statistics", "MATLAB"], "snippet": "Student Researcher, 2027 share Share Student Researcher, 2027 • linkCopy link • emailEmail a friend corporate_fareGoogleplaceZürich, Switzerland; Berlin, Germany; +8 more; +7 morebar_chartIntern & Apprentice Apply share Share Student Researcher, 2027 • linkCopy link • emailEmail a friend info_outline X Please complete your application before December 13, 2026. We encourage you…", "source": "browser", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "Learn more about Student Researcher, 2027", "tracks": ["ML/AI", "Research"], "url": "https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027?q=intern&location=Switzerland"}
+{"cities": ["Baden"], "city": "Baden", "company": "Hitachi Energy", "company_key": "hitachi-energy", "department": null, "details": true, "duration": {"fit": false, "label": "12 mo", "max": 12.0, "min": 12.0}, "first_seen": "2026-12-20", "fits": false, "flags": [], "id": "57816d648261", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Baden-Daettwil, Aargau, Switzerland", "match": 0, "origin": "hitachi-energy", "phd_only": false, "posted_at": "2026-12-16", "relevance": 36, "remote": false, "salary": null, "sector": "Industry", "skills": ["Python", "MATLAB"], "snippet": "Location: Baden-Daettwil, Aargau, Switzerland Job ID: R0153909 Date Posted: 2026-12-16 Company Name: HITACHI ENERGY LTD Profession (Job Category): Administration & Facilities Job Schedule: Full time Remote: No Job Description: The opportunity The design of high voltage (HV) devices, such as gas circuit breakers (CB), requires – among others – the prediction of the dielectric…", "source": "workday", "stale": false, "start": null, "title": "Internship in CFD Simulations", "tracks": [], "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-CFD-Simulations--f-m-d-_R0153909"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Amazon", "company_key": "amazon", "department": "Applied Science", "details": true, "duration": null, "first_seen": "2026-12-19", "fits": true, "flags": [], "id": "15fe2e74be3f", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "CH, Zurich", "match": 44, "origin": "amazon", "phd_only": false, "posted_at": "2026-12-18", "relevance": 65, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "C++", "Java", "LLMs", "Computer vision", "Statistics"], "snippet": "Join the next revolution in robotics at Amazon's Frontier AI & Robotics team, where you'll work alongside world-renowned AI pioneers to push the boundaries of what's possible in robotic intelligence. Completing an Applied Science internship, you'll be at the forefront of developing breakthrough foundation models that enable robots to perceive, understand, and interact with the…", "source": "amazon", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"},
+{"cities": ["Basel"], "city": "Basel", "company": "Roche", "company_key": "roche", "department": null, "details": true, "duration": {"fit": false, "label": "10–12 mo", "max": 12.0, "min": 10.0}, "first_seen": "2026-12-18", "fits": false, "flags": [], "id": "6a7e7dd8760d", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Basel", "match": 0, "origin": "roche", "phd_only": false, "posted_at": "2026-12-18", "relevance": 57, "remote": false, "salary": null, "sector": "Pharma & health", "skills": ["Python", "LLMs", "RAG"], "snippet": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to…", "source": "workday", "stale": false, "start": {"fit": false, "label": "Mar 2027", "month": "2027-03"}, "title": "Intern in AI for Genomics and Drug Safety (Basel, 10-12 Months)", "tracks": ["ML/AI", "Bio/Health"], "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Climeworks", "company_key": "climeworks", "department": "Operations", "details": true, "duration": {"fit": true, "label": "6 mo", "max": 6.0, "min": 6.0}, "first_seen": "2026-12-16", "fits": false, "flags": [], "id": "32e33206617c", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Zurich, Zürich, Switzerland", "match": 48, "origin": "climeworks", "phd_only": false, "posted_at": "2026-12-16", "relevance": 87, "remote": false, "salary": {"max": 2200, "min": 2200, "text": "chf 2,200 per month"}, "sector": "Climate", "skills": ["Python", "SQL"], "snippet": "• Turning Data into Impact: You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology. • Data Analytics: You will develop and maintain Python scripts and SQL queries that process and analyze data from our production plants, R&D facilities, and business systems to…", "source": "recruitee", "stale": false, "start": {"fit": false, "label": "Feb 2027", "month": "2027-02"}, "title": "Intern in Data and AI Products (80-100%)", "tracks": ["ML/AI"], "url": "https://climeworks.recruitee.com/o/intern-in-data-and-ai-products-80-100"},
+{"cities": ["Basel", "Rotkreuz"], "city": "Basel", "company": "Roche", "company_key": "roche", "department": null, "details": true, "duration": {"fit": true, "label": "6–12 mo", "max": 12.0, "min": 6.0}, "first_seen": "2026-12-14", "fits": false, "flags": [], "id": "43aa72794619", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Basel", "match": 55, "origin": "roche", "phd_only": false, "posted_at": "2026-12-14", "relevance": 100, "remote": false, "salary": null, "sector": "Pharma & health", "skills": ["Python", "SQL"], "snippet": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to…", "source": "workday", "stale": false, "start": {"fit": false, "label": "Dec 2026", "month": "2026-12"}, "title": "Workforce Optimization / Strategies (Data Science) Intern", "tracks": ["ML/AI", "Data Science"], "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Workforce-Optimization---Strategies--Data-Science--Intern_202609-124186"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-12-12", "fits": false, "flags": [], "id": "2243f4248abd", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland, Zurich", "match": 18, "origin": "nvidia", "phd_only": true, "posted_at": "2026-10-09", "relevance": 43, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "JAX", "C++", "CUDA", "Computer vision", "Reinforcement learning", "ROS"], "snippet": "NVIDIA is at the forefront of the AI and robotics revolution, and NVIDIA’s robotics teams are on a mission to build the essential technology that can enable any company to become a robotics company. The Seattle Robotics Lab is uniquely positioned at the intersection of open academic research and real-world industry impact, pursuing fundamental and applied robotics research…", "source": "workday", "stale": false, "start": {"fit": true, "label": "Summer 2027", "month": "2027-06"}, "title": "PhD Research Intern, Robotics - Summer 2027", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Robotics---Summer-2027_JR2027294"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-12-03", "fits": true, "flags": [], "id": "b3052c1706cc", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland, Zurich", "match": 52, "origin": "nvidia", "phd_only": false, "posted_at": "2026-12-02", "relevance": 79, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "LLMs", "Computer vision", "NLP", "Reinforcement learning", "Statistics"], "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars…", "source": "workday", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "Research Scientist Intern - 2027", "tracks": ["ML/AI", "Research"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Flexion Robotics", "company_key": "flexion-robotics", "department": "AI Engineering", "details": true, "duration": null, "first_seen": "2026-12-03", "fits": true, "flags": [], "id": "6f192b609327", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Zürich, Zurich, Switzerland", "match": 34, "origin": "flexion-robotics", "phd_only": false, "posted_at": "2026-12-02", "relevance": 45, "remote": false, "salary": null, "sector": "Robotics", "skills": ["Python", "PyTorch", "LLMs", "Computer vision", "Reinforcement learning"], "snippet": "About Flexion At Flexion, we're building the intelligence layer powering the next generation of humanoid robots. Our mission is to accelerate the transition from fragile prototypes to real-world humanoid deployment. We are founded by leading scientists in robot reinforcement learning (ex-Nvidia, ex-ETH Zürich), and backed by leading international VC firms. In just months,…", "source": "workable", "stale": false, "start": null, "title": "Research Intern - World Representations", "tracks": ["ML/AI", "Research"], "url": "https://apply.workable.com/j/41D551E5FD"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Flexion Robotics", "company_key": "flexion-robotics", "department": "AI Engineering", "details": true, "duration": null, "first_seen": "2026-11-22", "fits": true, "flags": [], "id": "2d3345ec9c9d", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Zürich, Zurich, Switzerland", "match": 50, "origin": "flexion-robotics", "phd_only": false, "posted_at": "2025-12-23", "relevance": 76, "remote": false, "salary": null, "sector": "Robotics", "skills": ["Python", "PyTorch", "Reinforcement learning", "Time series"], "snippet": "About Flexion: At Flexion, we're building the intelligence layer powering the next generation of humanoid robots. Our mission is to accelerate the transition from fragile prototypes to real-world deployment of humanoids. We are founded by leading scientists in robot reinforcement learning (ex-Nvidia, ex-ETH Zürich) and backed by leading international VC firms. Within a few…", "source": "workable", "stale": false, "start": null, "title": "Internship - Humanoid Motion Generation (Diffusion or Flow Matching)", "tracks": ["ML/AI"], "url": "https://apply.workable.com/j/BC921EFCF7"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Amazon", "company_key": "amazon", "department": "Applied Science", "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "0790c097b4f9", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "CH, Zurich", "match": 62, "origin": "amazon", "phd_only": false, "posted_at": "2026-11-10", "relevance": 100, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "SQL", "C++", "Java", "Statistics"], "snippet": "Are you a MS or PhD student interested in a 2026 Applied Science Internship in the field of Robotics? Do you enjoy diving deep into hard technical problems and coming up with solutions that enable successful products that improve the lives of people in a meaningful way? If this describes you, come join our research teams at Amazon. Key job responsibilities As an Applied…", "source": "amazon", "stale": false, "start": null, "title": "Applied Scientist Intern - VLA and DATA, RIVR", "tracks": ["ML/AI", "Research"], "url": "https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "f1fb31636c1b", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland, Zurich", "match": 60, "origin": "nvidia", "phd_only": false, "posted_at": "2026-11-03", "relevance": 67, "remote": false, "salary": null, "sector": "Big tech", "skills": ["C++", "CUDA", "LLMs"], "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars…", "source": "workday", "stale": false, "start": {"fit": true, "label": "Summer 2027", "month": "2027-06"}, "title": "AI Compiler Intern, CUDA Tile IR - Summer 2027", "tracks": ["ML/AI"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Pinterest", "company_key": "pinterest", "department": "University Engineering", "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "50227b27021f", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Zurich, CH", "match": 50, "origin": "pinterest", "phd_only": false, "posted_at": "2026-10-01", "relevance": 75, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "TensorFlow", "Spark", "C++", "Java", "Computer vision", "NLP"], "snippet": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for…", "source": "greenhouse", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "Machine Learning Intern 2027 (Zurich)", "tracks": ["ML/AI"], "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "57aaa510166a", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland, Zurich", "match": 48, "origin": "nvidia", "phd_only": false, "posted_at": "2026-10-20", "relevance": 71, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "C++"], "snippet": "NVIDIA's invention of the GPU 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI — the next era of computing — with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. Today, we are…", "source": "workday", "stale": false, "start": null, "title": "AI Compiler Formal Verification Intern", "tracks": ["ML/AI"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025"},
+{"cities": ["Geneva"], "city": "Geneva", "company": "CERN", "company_key": "cern", "department": "Any", "details": true, "duration": {"fit": false, "label": "4 mo", "max": 4.0, "min": 4.0}, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "ea2b8426bab1", "kind": "internship", "lang": "en", "languages": ["fr"], "last_seen": "2026-12-20", "location": "Geneva, GE, Switzerland", "match": 40, "origin": "cern", "phd_only": false, "posted_at": "2026-11-04", "relevance": 100, "remote": false, "salary": null, "sector": "Research", "skills": [], "snippet": "Job Description What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your interests and see how your studies come to life.…", "source": "smartrecruiters", "stale": false, "start": {"fit": true, "label": "Flexible", "month": null}, "title": "Short Term Internship 2027 - Data Science, AI & Analytics", "tracks": ["ML/AI", "Data Science"], "url": "https://jobs.smartrecruiters.com/CERN/744000159629244-short-term-internship-2027-data-science-ai-analytics"},
+{"cities": [], "city": null, "company": "Apple", "company_key": "apple", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "40fab4a8c384", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland", "match": 38, "origin": "apple", "phd_only": false, "posted_at": null, "relevance": 53, "remote": false, "salary": null, "sector": "Big tech", "skills": [], "snippet": "• Apple • • Store • Mac • iPad • iPhone • Watch • Vision • AirPods • TV & Home • Entertainment • Accessories • Support • • 0+ Careers at Apple • • Work at Apple • • Life at Apple • • Profile • • Sign In Search Apple Footer Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard…", "source": "browser", "stale": false, "start": null, "title": "Machine Learning and Artificial Intelligence Masters Internships", "tracks": ["ML/AI"], "url": "https://jobs.apple.com/en-us/details/200664221-3810/machine-learning-and-artificial-intelligence-masters-internships?team=STDNT"},
+{"cities": [], "city": null, "company": "Apple", "company_key": "apple", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": true, "flags": [], "id": "da4dc9a359db", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland", "match": 38, "origin": "apple", "phd_only": false, "posted_at": null, "relevance": 53, "remote": false, "salary": null, "sector": "Big tech", "skills": [], "snippet": "• Apple • • Store • Mac • iPad • iPhone • Watch • Vision • AirPods • TV & Home • Entertainment • Accessories • Support • • 0+ Careers at Apple • • Work at Apple • • Life at Apple • • Profile • • Sign In Search Apple Footer Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard…", "source": "browser", "stale": false, "start": null, "title": "Machine Learning and Artificial Intelligence Undergrad Internships", "tracks": ["ML/AI"], "url": "https://jobs.apple.com/en-us/details/200664780-3810/machine-learning-and-artificial-intelligence-undergrad-internships?team=STDNT"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "7bb407a62b21", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland, Zurich", "match": 27, "origin": "nvidia", "phd_only": true, "posted_at": "2026-10-09", "relevance": 62, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "JAX", "Reinforcement learning"], "snippet": "Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, encouraging…", "source": "workday", "stale": false, "start": {"fit": true, "label": "Summer 2027", "month": "2027-06"}, "title": "Robotics Simulation and Evaluation PhD Intern - Summer 2027", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Robotics-Simulation-and-Evaluation-PhD-Intern---Summer-2027_JR2027531"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Artifact", "company_key": "artifact", "department": "Technical", "details": true, "duration": {"fit": false, "label": "3 mo", "max": 3.0, "min": 3.0}, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "5f2826994bd7", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Zürich Oerlikon, Zürich, Switzerland", "match": 26, "origin": "artifact", "phd_only": false, "posted_at": "2024-04-23", "relevance": 99, "remote": false, "salary": null, "sector": "AI consulting", "skills": ["Python", "PyTorch", "TensorFlow", "scikit-learn", "SQL", "Spark", "Docker", "AWS"], "snippet": "Description AI brings huge potential, but many companies are still struggling to release the desired impact. We are a pragmatic and dynamic team to help “empower our business clients with AI”. You, as a talent, are needed to grow our business which started up from three founders with proven track-records in AI consulting and scaled AI implementations. For our powerful team, we…", "source": "recruitee", "stale": false, "start": null, "title": "AI Engineer / Consultant - Internship", "tracks": ["ML/AI"], "url": "https://artifactsa.recruitee.com/o/ai-engineer-consultant-internship"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "NVIDIA", "company_key": "nvidia", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "3039af216a96", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland, Zurich", "match": 24, "origin": "nvidia", "phd_only": true, "posted_at": "2026-09-28", "relevance": 85, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "PyTorch", "C++", "CUDA", "Reinforcement learning"], "snippet": "We are recruiting outstanding Research Interns to work on autonomous vehicles, robotics, and physical AI! Intelligent machines that can perceive, reason, and safely interact with people and the physical world are rapidly becoming a reality. Self-driving cars, autonomous delivery and construction vehicles, mobile manipulators, and other robotic systems are moving closer to…", "source": "workday", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "PhD Research Intern, Autonomous Systems and Physical AI Research - 2027", "tracks": ["ML/AI", "Research", "Robotics"], "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024606-1"},
+{"cities": [], "city": null, "company": "Apple", "company_key": "apple", "department": null, "details": true, "duration": null, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "09b81561fb8e", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Switzerland", "match": 8, "origin": "apple", "phd_only": true, "posted_at": null, "relevance": 53, "remote": false, "salary": null, "sector": "Big tech", "skills": [], "snippet": "• Apple • • Store • Mac • iPad • iPhone • Watch • Vision • AirPods • TV & Home • Entertainment • Accessories • Support • • 0+ Careers at Apple • • Work at Apple • • Life at Apple • • Profile • • Sign In Search Apple Footer Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard…", "source": "browser", "stale": false, "start": null, "title": "Machine Learning and Artificial Intelligence PhD Internships", "tracks": ["ML/AI", "Research"], "url": "https://jobs.apple.com/en-us/details/200664223-3810/machine-learning-and-artificial-intelligence-phd-internships?team=STDNT"},
+{"cities": ["Zürich"], "city": "Zürich", "company": "Google", "company_key": "google", "department": null, "details": true, "duration": {"fit": false, "label": "3 mo", "max": 3.0, "min": 3.0}, "first_seen": "2026-11-21", "fits": false, "flags": [], "id": "8519f9f78eec", "kind": "internship", "lang": "en", "languages": [], "last_seen": "2026-12-20", "location": "Zürich, Switzerland", "match": 0, "origin": "google", "phd_only": false, "posted_at": null, "relevance": 35, "remote": false, "salary": null, "sector": "Big tech", "skills": ["Python", "C++", "Java", "GCP", "Computer vision", "NLP", "Statistics", "MATLAB"], "snippet": "Student Researcher, 2027 share Share Student Researcher, 2027 • linkCopy link • emailEmail a friend corporate_fareGoogleplaceZürich, Switzerland; Berlin, Germany; +8 more; +7 morebar_chartIntern & Apprentice Apply share Share Student Researcher, 2027 • linkCopy link • emailEmail a friend info_outline X Please complete your application before December 13, 2026. We encourage you…", "source": "browser", "stale": false, "start": {"fit": null, "label": "2027", "month": null}, "title": "Learn more about Student Researcher, 2027", "tracks": ["ML/AI", "Research"], "url": "https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027?q=intern&location=Switzerland"}
  ]
 }
